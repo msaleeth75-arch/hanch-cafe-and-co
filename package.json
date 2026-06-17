@@ -1,0 +1,18 @@
+{
+  "name": "hansh-cafe-management-app",
+  "version": "1.0.0",
+  "description": "Modern food ordering and café management app for Hansh Cafe & Co with Mobile App Simulator & Admin Dashboard",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "cafe",
+    "ordering",
+    "management",
+    "dashboard",
+    "mobile-simulator"
+  ],
+  "author": "Antigravity AI Pair Programmer",
+  "license": "ISC"
+}

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hansh Cafe & Co - Premium Mobile Food Ordering App and Café Management System.">
+  <title>Hansh Cafe & Co. | Mobile Ordering & Cafe Management System</title>
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons Library -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- DUAL PANEL SHOWCASE VIEWPORT -->
+  <div class="showcase-container">
+    
+    <!-- View Switcher Toggles (Premium Presentation UI) -->
+    <div class="pane-toggles">
+      <button class="pane-btn active" id="btn-show-both" title="Side-by-side Dual Mode">
+        <i data-lucide="columns"></i> Dual Mode
+      </button>
+      <button class="pane-btn" id="btn-show-mobile" title="View Customer App Only">
+        <i data-lucide="smartphone"></i> Customer Mobile App
+      </button>
+      <button class="pane-btn" id="btn-show-admin" title="View Admin Dashboard Only">
+        <i data-lucide="layout-dashboard"></i> Admin Control Board
+      </button>
+      <button class="pane-btn" id="btn-theme-toggle" title="Toggle Dark/Light Mode">
+        <i data-lucide="sun"></i> Theme
+      </button>
+    </div>
+
+    <!-- LEFT SIDE: CUSTOMER MOBILE SIMULATOR -->
+    <section class="simulator-pane" id="pane-simulator">
+      
+      <!-- Virtual Smartphone Chassis -->
+      <div class="phone-shell">
+        <div class="phone-notch">
+          <div class="phone-speaker"></div>
+          <div class="phone-camera"></div>
+        </div>
+        
+        <!-- Inside Screen -->
+        <div class="phone-screen">
+          
+          <!-- Simulated Status Bar -->
+          <div class="phone-status-bar">
+            <span class="status-bar-time" id="sim-time">19:30</span>
+            <div class="status-bar-icons">
+              <i data-lucide="signal" style="width: 12px; height: 12px;"></i>
+              <i data-lucide="wifi" style="width: 12px; height: 12px;"></i>
+              <i data-lucide="battery" style="width: 14px; height: 14px;"></i>
+            </div>
+          </div>
+          
+          <!-- Dynamic Content Viewport -->
+          <main class="phone-content" id="mobile-viewport">
+            <!-- Dynamic Customer Screens loaded here via app.js -->
+          </main>
+          
+          <!-- Bottom Tab Navigation Bar -->
+          <nav class="phone-nav-bar" id="mobile-navbar">
+            <button class="nav-item active" data-screen="home">
+              <i data-lucide="home"></i>
+              <span>Home</span>
+            </button>
+            <button class="nav-item" data-screen="menu">
+              <i data-lucide="utensils-crossorders"></i>
+              <span>Menu</span>
+            </button>
+            <button class="nav-item" data-screen="cart" style="position: relative;">
+              <i data-lucide="shopping-bag"></i>
+              <span>Cart</span>
+              <span class="cart-nav-badge" id="cart-badge" style="display: none;">0</span>
+            </button>
+            <button class="nav-item" data-screen="reserve">
+              <i data-lucide="calendar"></i>
+              <span>Book Table</span>
+            </button>
+            <button class="nav-item" data-screen="loyalty">
+              <i data-lucide="award"></i>
+              <span>Rewards</span>
+            </button>
+            <button class="nav-item" data-screen="contact">
+              <i data-lucide="map-pin"></i>
+              <span>Contact</span>
+            </button>
+          </nav>
+          
+          <!-- iOS-style home indicator -->
+          <div class="phone-home-indicator"></div>
+        </div>
+      </div>
+      
+    </section>
+
+    <!-- RIGHT SIDE: DESKTOP CAFE ADMIN DASHBOARD -->
+    <section class="dashboard-pane" id="pane-dashboard">
+      <div class="admin-container">
+        
+        <!-- Sidebar Navigation -->
+        <aside class="admin-sidebar">
+          <div class="sidebar-top">
+            <div class="admin-logo-wrapper">
+              <h1 class="admin-logo">
+                <i data-lucide="chef-hat"></i>
+                Hansh Cafe <span>Co.</span>
+              </h1>
+            </div>
+            
+            <nav class="admin-nav" id="admin-navbar">
+              <button class="admin-nav-item active" data-tab="analytics">
+                <i data-lucide="trending-up"></i>
+                <span>Sales Analytics</span>
+              </button>
+              <button class="admin-nav-item" data-tab="orders" id="admin-orders-tab">
+                <i data-lucide="shopping-cart"></i>
+                <span>Order Management</span>
+              </button>
+              <button class="admin-nav-item" data-tab="menu">
+                <i data-lucide="menu"></i>
+                <span>Menu Manager</span>
+              </button>
+              <button class="admin-nav-item" data-tab="reservations">
+                <i data-lucide="calendar-check"></i>
+                <span>Reservations</span>
+              </button>
+              <button class="admin-nav-item" data-tab="coupons">
+                <i data-lucide="ticket"></i>
+                <span>Offers & Coupons</span>
+              </button>
+              <button class="admin-nav-item" data-tab="inventory">
+                <i data-lucide="box"></i>
+                <span>Inventory Log</span>
+              </button>
+              <button class="admin-nav-item" data-tab="customers">
+                <i data-lucide="users"></i>
+                <span>Customer Base</span>
+              </button>
+            </nav>
+          </div>
+          
+          <div class="sidebar-bottom">
+            <div class="admin-nav-item" style="cursor: default; opacity: 0.7; font-size: 11px;">
+              <i data-lucide="shield-check"></i>
+              <span>Admin Logged In</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Dashboard Content Panel -->
+        <main class="admin-content" id="admin-viewport">
+          <!-- Dynamic Admin Screens loaded here via app.js -->
+        </main>
+        
+      </div>
+    </section>
+  </div>
+
+  <!-- POPUP TOAST NOTIFICATIONS (Real-Time simulator indicator) -->
+  <div class="toast-notification" id="toast-notify">
+    <div class="toast-icon">
+      <i data-lucide="bell" style="color: var(--color-primary-pink);"></i>
+    </div>
+    <div class="toast-content">
+      <div class="toast-title" id="toast-title">New Order Received!</div>
+      <div class="toast-message" id="toast-message">Order #9822 placed by Preeti Shenoy.</div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript App module -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
